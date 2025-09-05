@@ -1,0 +1,1453 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "Param199",
+			"GroupId": "",
+			"Name": "主鏡頭  放大縮小"
+		},
+		{
+			"Id": "Param209",
+			"GroupId": "",
+			"Name": "主鏡頭_____ X"
+		},
+		{
+			"Id": "Param210",
+			"GroupId": "",
+			"Name": "主鏡頭_____ Y"
+		},
+		{
+			"Id": "Param10",
+			"GroupId": "",
+			"Name": "主晃動X"
+		},
+		{
+			"Id": "Param11",
+			"GroupId": "",
+			"Name": "主晃動Y"
+		},
+		{
+			"Id": "Param34",
+			"GroupId": "",
+			"Name": "身體-晃動X"
+		},
+		{
+			"Id": "Param33",
+			"GroupId": "",
+			"Name": "身體-晃動Y"
+		},
+		{
+			"Id": "Param44",
+			"GroupId": "",
+			"Name": "後髮Z01-1"
+		},
+		{
+			"Id": "Param121",
+			"GroupId": "",
+			"Name": "後髮Z01-1"
+		},
+		{
+			"Id": "Param176",
+			"GroupId": "",
+			"Name": "後髮Z01-1"
+		},
+		{
+			"Id": "Param143",
+			"GroupId": "",
+			"Name": "整體後髮挫開01"
+		},
+		{
+			"Id": "Param144",
+			"GroupId": "",
+			"Name": "整體後髮挫開02"
+		},
+		{
+			"Id": "Param145",
+			"GroupId": "",
+			"Name": "最後法強烈飄動Y01-1"
+		},
+		{
+			"Id": "Param191",
+			"GroupId": "",
+			"Name": "最後法強烈飄動Y01-1"
+		},
+		{
+			"Id": "Param71",
+			"GroupId": "",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param228",
+			"GroupId": "",
+			"Name": "踱步用"
+		},
+		{
+			"Id": "Param120",
+			"GroupId": "",
+			"Name": ">撥髮手圖層開關"
+		},
+		{
+			"Id": "Param135",
+			"GroupId": "",
+			"Name": ">放腿手開關"
+		},
+		{
+			"Id": "Param97",
+			"GroupId": "",
+			"Name": ">撥髮手開關"
+		},
+		{
+			"Id": "Param98",
+			"GroupId": "",
+			"Name": "<放大腿手開關"
+		},
+		{
+			"Id": "Param118",
+			"GroupId": "",
+			"Name": "<生氣手開關"
+		},
+		{
+			"Id": "Param119",
+			"GroupId": "",
+			"Name": ">生氣手開關"
+		},
+		{
+			"Id": "Param142",
+			"GroupId": "",
+			"Name": "臉紅開關"
+		},
+		{
+			"Id": "Param198",
+			"GroupId": "",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param225",
+			"GroupId": "ParamGroup7",
+			"Name": "------FK手分界線--------------"
+		},
+		{
+			"Id": "Param215",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉開關"
+		},
+		{
+			"Id": "Param216",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手X"
+		},
+		{
+			"Id": "Param217",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手Y"
+		},
+		{
+			"Id": "Param218",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手R"
+		},
+		{
+			"Id": "Param219",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手R02"
+		},
+		{
+			"Id": "Param220",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手大小"
+		},
+		{
+			"Id": "Param221",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手X01-1"
+		},
+		{
+			"Id": "Param222",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手Y01-1"
+		},
+		{
+			"Id": "Param223",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手捏捏"
+		},
+		{
+			"Id": "Param224",
+			"GroupId": "ParamGroup7",
+			"Name": "收起來"
+		},
+		{
+			"Id": "Param211",
+			"GroupId": "ParamGroup7",
+			"Name": "------IK手分界線--------------"
+		},
+		{
+			"Id": "Param197",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉開關"
+		},
+		{
+			"Id": "Param203",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手X"
+		},
+		{
+			"Id": "Param204",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手Y"
+		},
+		{
+			"Id": "Param205",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手R"
+		},
+		{
+			"Id": "Param206",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手R02"
+		},
+		{
+			"Id": "Param207",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手大小"
+		},
+		{
+			"Id": "Param200",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手X01-1"
+		},
+		{
+			"Id": "Param201",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手Y01-1"
+		},
+		{
+			"Id": "Param202",
+			"GroupId": "ParamGroup7",
+			"Name": "捏臉手捏捏"
+		},
+		{
+			"Id": "Param208",
+			"GroupId": "ParamGroup7",
+			"Name": "收起來"
+		},
+		{
+			"Id": "Param214",
+			"GroupId": "ParamGroup7",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param193",
+			"GroupId": "ParamGroup5",
+			"Name": ">肩膀"
+		},
+		{
+			"Id": "Param194",
+			"GroupId": "ParamGroup5",
+			"Name": "<肩膀"
+		},
+		{
+			"Id": "Param195",
+			"GroupId": "ParamGroup5",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param139",
+			"GroupId": "ParamGroup5",
+			"Name": ">放腿手下繩01-1"
+		},
+		{
+			"Id": "Param140",
+			"GroupId": "ParamGroup5",
+			"Name": ">放腿手下繩01-1"
+		},
+		{
+			"Id": "Param141",
+			"GroupId": "ParamGroup5",
+			"Name": ">放腿手下繩Y01-1"
+		},
+		{
+			"Id": "Param138",
+			"GroupId": "ParamGroup5",
+			"Name": ">放腿手袖晃X01-1"
+		},
+		{
+			"Id": "Param137",
+			"GroupId": "ParamGroup5",
+			"Name": ">放腿手袖晃01-1"
+		},
+		{
+			"Id": "Param136",
+			"GroupId": "ParamGroup5",
+			"Name": ">放腿手袖晃01-1"
+		},
+		{
+			"Id": "Param123",
+			"GroupId": "ParamGroup5",
+			"Name": "<放腿手袖晃01-1"
+		},
+		{
+			"Id": "Param124",
+			"GroupId": "ParamGroup5",
+			"Name": "<放腿手袖晃01-1"
+		},
+		{
+			"Id": "Param125",
+			"GroupId": "ParamGroup5",
+			"Name": "<放腿手袖晃01-1"
+		},
+		{
+			"Id": "Param122",
+			"GroupId": "ParamGroup5",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param107",
+			"GroupId": "ParamGroup5",
+			"Name": ">生氣手01-1"
+		},
+		{
+			"Id": "Param108",
+			"GroupId": "ParamGroup5",
+			"Name": ">生氣手01-1"
+		},
+		{
+			"Id": "Param109",
+			"GroupId": "ParamGroup5",
+			"Name": ">生氣手01-1"
+		},
+		{
+			"Id": "Param110",
+			"GroupId": "ParamGroup5",
+			"Name": ">生氣手指01-1"
+		},
+		{
+			"Id": "Param111",
+			"GroupId": "ParamGroup5",
+			"Name": ">生氣手指01-1"
+		},
+		{
+			"Id": "Param112",
+			"GroupId": "ParamGroup5",
+			"Name": ">手上繩X01-1"
+		},
+		{
+			"Id": "Param113",
+			"GroupId": "ParamGroup5",
+			"Name": ">手上繩Y01-1"
+		},
+		{
+			"Id": "Param227",
+			"GroupId": "ParamGroup5",
+			"Name": ">手上繩特01-1"
+		},
+		{
+			"Id": "Param114",
+			"GroupId": "ParamGroup5",
+			"Name": ">手下繩01-1"
+		},
+		{
+			"Id": "Param115",
+			"GroupId": "ParamGroup5",
+			"Name": ">手下繩01-1"
+		},
+		{
+			"Id": "Param116",
+			"GroupId": "ParamGroup5",
+			"Name": ">手下繩01-1"
+		},
+		{
+			"Id": "Param117",
+			"GroupId": "ParamGroup5",
+			"Name": ">手下繩特01-1"
+		},
+		{
+			"Id": "Param106",
+			"GroupId": "ParamGroup5",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param99",
+			"GroupId": "ParamGroup5",
+			"Name": "<生氣手01-1"
+		},
+		{
+			"Id": "Param100",
+			"GroupId": "ParamGroup5",
+			"Name": "<生氣手01-1"
+		},
+		{
+			"Id": "Param101",
+			"GroupId": "ParamGroup5",
+			"Name": "<生氣手01-1"
+		},
+		{
+			"Id": "Param105",
+			"GroupId": "ParamGroup5",
+			"Name": "<生氣手上手Y01-1"
+		},
+		{
+			"Id": "Param104",
+			"GroupId": "ParamGroup5",
+			"Name": "<生氣手下手Y01-1"
+		},
+		{
+			"Id": "Param102",
+			"GroupId": "ParamGroup5",
+			"Name": "<生氣手指01-1"
+		},
+		{
+			"Id": "Param103",
+			"GroupId": "ParamGroup5",
+			"Name": "<生氣手指01-1"
+		},
+		{
+			"Id": "Param95",
+			"GroupId": "ParamGroup5",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param53",
+			"GroupId": "ParamGroup5",
+			"Name": "<放腿手01-1"
+		},
+		{
+			"Id": "Param54",
+			"GroupId": "ParamGroup5",
+			"Name": "<放腿手01-1"
+		},
+		{
+			"Id": "Param55",
+			"GroupId": "ParamGroup5",
+			"Name": "<放腿手腕"
+		},
+		{
+			"Id": "Param56",
+			"GroupId": "ParamGroup5",
+			"Name": "<放腿手指"
+		},
+		{
+			"Id": "Param96",
+			"GroupId": "ParamGroup5",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param212",
+			"GroupId": "ParamGroup5",
+			"Name": "先瀏海開關"
+		},
+		{
+			"Id": "Param213",
+			"GroupId": "ParamGroup5",
+			"Name": "先瀏海01-1"
+		},
+		{
+			"Id": "Param59",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手01-1"
+		},
+		{
+			"Id": "Param60",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手01-1"
+		},
+		{
+			"Id": "Param61",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手腕"
+		},
+		{
+			"Id": "Param62",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手指"
+		},
+		{
+			"Id": "Param63",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手指"
+		},
+		{
+			"Id": "Param57",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手X01-1"
+		},
+		{
+			"Id": "Param58",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手Y01-1"
+		},
+		{
+			"Id": "Param134",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手Y_往下"
+		},
+		{
+			"Id": "Param64",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手_X手段帶"
+		},
+		{
+			"Id": "Param65",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手_Y手段帶"
+		},
+		{
+			"Id": "Param66",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手_主下段帶"
+		},
+		{
+			"Id": "Param67",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手_下段帶"
+		},
+		{
+			"Id": "Param68",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手_下段帶"
+		},
+		{
+			"Id": "Param69",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手_下段帶"
+		},
+		{
+			"Id": "Param70",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手_下段帶特"
+		},
+		{
+			"Id": "Param132",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手晃01-1"
+		},
+		{
+			"Id": "Param133",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手晃01-1"
+		},
+		{
+			"Id": "Param130",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手晃01-1"
+		},
+		{
+			"Id": "Param131",
+			"GroupId": "ParamGroup5",
+			"Name": ">撥髮手晃01-1"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "ParamGroup",
+			"Name": "眼睛大小"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "ParamGroup",
+			"Name": "眼球大小"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "ParamGroup",
+			"Name": "左眼"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "ParamGroup",
+			"Name": "右眼"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "ParamGroup",
+			"Name": "微笑"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "ParamGroup",
+			"Name": "眼珠 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "ParamGroup",
+			"Name": "眼珠 Y"
+		},
+		{
+			"Id": "Param196",
+			"GroupId": "ParamGroup",
+			"Name": "股嘴開關"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "ParamGroup",
+			"Name": "嘴　变形"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "ParamGroup",
+			"Name": "嘴　张开和闭合"
+		},
+		{
+			"Id": "ParamMouthX2",
+			"GroupId": "ParamGroup",
+			"Name": "歪嘴"
+		},
+		{
+			"Id": "MouthShrug2",
+			"GroupId": "ParamGroup",
+			"Name": "頂嘴"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "ParamGroup",
+			"Name": "右眉　上下"
+		},
+		{
+			"Id": "ParamBrowRX",
+			"GroupId": "ParamGroup",
+			"Name": "右眉　左右"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "ParamGroup",
+			"Name": "右眉　角度"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "ParamGroup",
+			"Name": "右眉　変形"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "ParamGroup",
+			"Name": "左眉上下"
+		},
+		{
+			"Id": "ParamBrowLX",
+			"GroupId": "ParamGroup",
+			"Name": "左眉　左右"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "ParamGroup",
+			"Name": "左眉　角度"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "ParamGroup",
+			"Name": "左眉　変形"
+		},
+		{
+			"Id": "Param190",
+			"GroupId": "ParamGroup3",
+			"Name": "------對齊線--------------"
+		},
+		{
+			"Id": "Param126",
+			"GroupId": "ParamGroup3",
+			"Name": "<耳飾01-1"
+		},
+		{
+			"Id": "Param128",
+			"GroupId": "ParamGroup3",
+			"Name": "<耳飾01-1"
+		},
+		{
+			"Id": "Param129",
+			"GroupId": "ParamGroup3",
+			"Name": "<耳飾01-1"
+		},
+		{
+			"Id": "Param127",
+			"GroupId": "ParamGroup3",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param25",
+			"GroupId": "ParamGroup3",
+			"Name": "側兩搓髮R01-1"
+		},
+		{
+			"Id": "Param27",
+			"GroupId": "ParamGroup3",
+			"Name": "側兩搓髮R01-1"
+		},
+		{
+			"Id": "Param28",
+			"GroupId": "ParamGroup3",
+			"Name": "側兩搓髮R01-1"
+		},
+		{
+			"Id": "Param26",
+			"GroupId": "ParamGroup3",
+			"Name": "側兩搓髮L01-1"
+		},
+		{
+			"Id": "Param30",
+			"GroupId": "ParamGroup3",
+			"Name": "側兩搓髮L01-1"
+		},
+		{
+			"Id": "Param31",
+			"GroupId": "ParamGroup3",
+			"Name": "側兩搓髮L01-1"
+		},
+		{
+			"Id": "Param46",
+			"GroupId": "ParamGroup3",
+			"Name": "側兩搓髮特ALL01-1"
+		},
+		{
+			"Id": "Param151",
+			"GroupId": "ParamGroup3",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param20",
+			"GroupId": "ParamGroup3",
+			"Name": "髮M晃02-1"
+		},
+		{
+			"Id": "Param21",
+			"GroupId": "ParamGroup3",
+			"Name": "髮M晃02-1"
+		},
+		{
+			"Id": "Param22",
+			"GroupId": "ParamGroup3",
+			"Name": "髮M晃02-1"
+		},
+		{
+			"Id": "Param17",
+			"GroupId": "ParamGroup3",
+			"Name": "髮M晃01-1"
+		},
+		{
+			"Id": "Param18",
+			"GroupId": "ParamGroup3",
+			"Name": "髮M晃01-1"
+		},
+		{
+			"Id": "Param19",
+			"GroupId": "ParamGroup3",
+			"Name": "髮M晃01-1"
+		},
+		{
+			"Id": "Param74",
+			"GroupId": "ParamGroup3",
+			"Name": "髮MY02-1"
+		},
+		{
+			"Id": "Param72",
+			"GroupId": "ParamGroup3",
+			"Name": "髮MY02-1"
+		},
+		{
+			"Id": "Param73",
+			"GroupId": "ParamGroup3",
+			"Name": "髮MY02-1"
+		},
+		{
+			"Id": "Param161",
+			"GroupId": "ParamGroup3",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param86",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮>01-1"
+		},
+		{
+			"Id": "Param87",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮>01-1"
+		},
+		{
+			"Id": "Param169",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮>01-1"
+		},
+		{
+			"Id": "Param170",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮>01-1"
+		},
+		{
+			"Id": "Param171",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮>01-1"
+		},
+		{
+			"Id": "Param172",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮>01-1"
+		},
+		{
+			"Id": "Param168",
+			"GroupId": "ParamGroup3",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param78",
+			"GroupId": "ParamGroup3",
+			"Name": ">髮下01-1"
+		},
+		{
+			"Id": "Param185",
+			"GroupId": "ParamGroup3",
+			"Name": ">髮下01-1"
+		},
+		{
+			"Id": "Param186",
+			"GroupId": "ParamGroup3",
+			"Name": ">髮下01-1"
+		},
+		{
+			"Id": "Param187",
+			"GroupId": "ParamGroup3",
+			"Name": ">髮下01-1"
+		},
+		{
+			"Id": "Param188",
+			"GroupId": "ParamGroup3",
+			"Name": ">髮下01-1"
+		},
+		{
+			"Id": "Param189",
+			"GroupId": "ParamGroup3",
+			"Name": ">髮下01-1"
+		},
+		{
+			"Id": "Param77",
+			"GroupId": "ParamGroup3",
+			"Name": ">髮下Y01-1"
+		},
+		{
+			"Id": "Param157",
+			"GroupId": "ParamGroup3",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param88",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮>02-1"
+		},
+		{
+			"Id": "Param89",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮>02-1"
+		},
+		{
+			"Id": "Param173",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮>02-1"
+		},
+		{
+			"Id": "Param174",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮>02-1"
+		},
+		{
+			"Id": "Param175",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮>02-1"
+		},
+		{
+			"Id": "Param152",
+			"GroupId": "ParamGroup3",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param75",
+			"GroupId": "ParamGroup3",
+			"Name": "<髮下01-1"
+		},
+		{
+			"Id": "Param178",
+			"GroupId": "ParamGroup3",
+			"Name": "<髮下01-1"
+		},
+		{
+			"Id": "Param180",
+			"GroupId": "ParamGroup3",
+			"Name": "<髮下01-1"
+		},
+		{
+			"Id": "Param179",
+			"GroupId": "ParamGroup3",
+			"Name": "<髮下01-1"
+		},
+		{
+			"Id": "Param76",
+			"GroupId": "ParamGroup3",
+			"Name": "<髮下Y01-1"
+		},
+		{
+			"Id": "Param181",
+			"GroupId": "ParamGroup3",
+			"Name": "髮絲<02-1"
+		},
+		{
+			"Id": "Param182",
+			"GroupId": "ParamGroup3",
+			"Name": "髮絲<02-1"
+		},
+		{
+			"Id": "Param183",
+			"GroupId": "ParamGroup3",
+			"Name": "髮絲<02-1"
+		},
+		{
+			"Id": "Param184",
+			"GroupId": "ParamGroup3",
+			"Name": "髮絲<02-1"
+		},
+		{
+			"Id": "Param177",
+			"GroupId": "ParamGroup3",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param82",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮<01-1"
+		},
+		{
+			"Id": "Param83",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮<01-1"
+		},
+		{
+			"Id": "Param148",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮<01-1"
+		},
+		{
+			"Id": "Param149",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮<01-1"
+		},
+		{
+			"Id": "Param150",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮<01-1"
+		},
+		{
+			"Id": "Param158",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮<01-1"
+		},
+		{
+			"Id": "Param159",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮<01-1"
+		},
+		{
+			"Id": "Param160",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮<01-1"
+		},
+		{
+			"Id": "Param155",
+			"GroupId": "ParamGroup3",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param84",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮<02-1"
+		},
+		{
+			"Id": "Param85",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮<02-1"
+		},
+		{
+			"Id": "Param162",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮<02-1"
+		},
+		{
+			"Id": "Param163",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮<02-1"
+		},
+		{
+			"Id": "Param164",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮<02-1"
+		},
+		{
+			"Id": "Param165",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮<02-1"
+		},
+		{
+			"Id": "Param154",
+			"GroupId": "ParamGroup3",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param79",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮ALL01-1"
+		},
+		{
+			"Id": "Param80",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮ALL01-2"
+		},
+		{
+			"Id": "Param81",
+			"GroupId": "ParamGroup3",
+			"Name": "後髮ALL01-3"
+		},
+		{
+			"Id": "Param153",
+			"GroupId": "ParamGroup3",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param90",
+			"GroupId": "ParamGroup3",
+			"Name": "最後法01-1"
+		},
+		{
+			"Id": "Param91",
+			"GroupId": "ParamGroup3",
+			"Name": "最後法01-1"
+		},
+		{
+			"Id": "Param92",
+			"GroupId": "ParamGroup3",
+			"Name": "最後法01-1"
+		},
+		{
+			"Id": "Param166",
+			"GroupId": "ParamGroup3",
+			"Name": "最後法01-1"
+		},
+		{
+			"Id": "Param167",
+			"GroupId": "ParamGroup3",
+			"Name": "最後法01-1"
+		},
+		{
+			"Id": "Param156",
+			"GroupId": "ParamGroup3",
+			"Name": "------分界線--------------"
+		},
+		{
+			"Id": "Param146",
+			"GroupId": "ParamGroup3",
+			"Name": "最後法<01-1"
+		},
+		{
+			"Id": "Param192",
+			"GroupId": "ParamGroup3",
+			"Name": "最後法<01-1"
+		},
+		{
+			"Id": "Param147",
+			"GroupId": "ParamGroup3",
+			"Name": "最後法>01-1"
+		},
+		{
+			"Id": "Param93",
+			"GroupId": "ParamGroup3",
+			"Name": "最後法Y01-1"
+		},
+		{
+			"Id": "Param94",
+			"GroupId": "ParamGroup3",
+			"Name": "最後法Y01-1"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "ParamGroup2",
+			"Name": "睫毛晃X01-1"
+		},
+		{
+			"Id": "Param4",
+			"GroupId": "ParamGroup2",
+			"Name": "睫毛晃Y01-1"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "ParamGroup2",
+			"Name": "睫毛晃X02-1"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "ParamGroup2",
+			"Name": "睫毛晃Y02-1"
+		},
+		{
+			"Id": "Param7",
+			"GroupId": "ParamGroup2",
+			"Name": "睫毛晃Y03-1"
+		},
+		{
+			"Id": "Param8",
+			"GroupId": "ParamGroup2",
+			"Name": "眼球彈跳01"
+		},
+		{
+			"Id": "Param9",
+			"GroupId": "ParamGroup2",
+			"Name": "眼球彈跳01"
+		},
+		{
+			"Id": "Param24",
+			"GroupId": "ParamGroup4",
+			"Name": "奶子X01-1"
+		},
+		{
+			"Id": "Param32",
+			"GroupId": "ParamGroup4",
+			"Name": "奶子Y01-1"
+		},
+		{
+			"Id": "Param29",
+			"GroupId": "ParamGroup4",
+			"Name": "奶子Y01-1"
+		},
+		{
+			"Id": "Param35",
+			"GroupId": "ParamGroup4",
+			"Name": "裙子X01-1"
+		},
+		{
+			"Id": "Param37",
+			"GroupId": "ParamGroup4",
+			"Name": "裙子X01-1"
+		},
+		{
+			"Id": "Param36",
+			"GroupId": "ParamGroup4",
+			"Name": "裙子X01-1"
+		},
+		{
+			"Id": "Param38",
+			"GroupId": "ParamGroup4",
+			"Name": "裙子X01-1"
+		},
+		{
+			"Id": "Param39",
+			"GroupId": "ParamGroup4",
+			"Name": "裙子X01-1"
+		},
+		{
+			"Id": "Param40",
+			"GroupId": "ParamGroup4",
+			"Name": "後群01-1"
+		},
+		{
+			"Id": "Param41",
+			"GroupId": "ParamGroup4",
+			"Name": "後群01-1"
+		},
+		{
+			"Id": "Param42",
+			"GroupId": "ParamGroup4",
+			"Name": "後群01-1"
+		},
+		{
+			"Id": "Param43",
+			"GroupId": "ParamGroup4",
+			"Name": "後群01-1"
+		},
+		{
+			"Id": "Param45",
+			"GroupId": "ParamGroup4",
+			"Name": "前裙子Y01-1"
+		},
+		{
+			"Id": "Param52",
+			"GroupId": "ParamGroup4",
+			"Name": "前裙子Y01-1"
+		},
+		{
+			"Id": "Param47",
+			"GroupId": "ParamGroup4",
+			"Name": "前裙子Y01-1"
+		},
+		{
+			"Id": "Param48",
+			"GroupId": "ParamGroup4",
+			"Name": "前裙子Y02-1"
+		},
+		{
+			"Id": "Param49",
+			"GroupId": "ParamGroup4",
+			"Name": "前裙子Y02-1"
+		},
+		{
+			"Id": "Param50",
+			"GroupId": "ParamGroup4",
+			"Name": "後裙子Y01-1"
+		},
+		{
+			"Id": "Param51",
+			"GroupId": "ParamGroup4",
+			"Name": "後裙子Y01-1"
+		},
+		{
+			"Id": "Param12",
+			"GroupId": "ParamGroup6",
+			"Name": "ROOT_X"
+		},
+		{
+			"Id": "Param13",
+			"GroupId": "ParamGroup6",
+			"Name": "ROOT_Y"
+		},
+		{
+			"Id": "Param226",
+			"GroupId": "ParamGroup6",
+			"Name": "ROOT_R"
+		},
+		{
+			"Id": "Param14",
+			"GroupId": "ParamGroup6",
+			"Name": "<腿01-1"
+		},
+		{
+			"Id": "Param16",
+			"GroupId": "ParamGroup6",
+			"Name": "<腿X01-1"
+		},
+		{
+			"Id": "Param15",
+			"GroupId": "ParamGroup6",
+			"Name": ">腿01-1"
+		},
+		{
+			"Id": "Param23",
+			"GroupId": "ParamGroup6",
+			"Name": ">腿X01-1"
+		},
+		{
+			"Id": "ParamAngleXTrue",
+			"GroupId": "ParamGroup6",
+			"Name": "角度X"
+		},
+		{
+			"Id": "ParamAngleYTrue",
+			"GroupId": "ParamGroup6",
+			"Name": "角度Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "ParamGroup6",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "ParamGroup6",
+			"Name": "脸颊泛红"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "ParamGroup6",
+			"Name": "身体旋转　X"
+		},
+		{
+			"Id": "ParamBodyAngleY2",
+			"GroupId": "ParamGroup6",
+			"Name": "身体旋转　Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ3",
+			"GroupId": "ParamGroup6",
+			"Name": "身体旋转　Z 01"
+		},
+		{
+			"Id": "ParamBodyAngleZ4",
+			"GroupId": "ParamGroup6",
+			"Name": "身体旋转　Z 02"
+		},
+		{
+			"Id": "ParamBodyAngleZ5",
+			"GroupId": "ParamGroup6",
+			"Name": "扭屁屁"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "ParamGroup6",
+			"Name": "呼吸"
+		}
+	],
+	"ParameterGroups": [
+		{
+			"Id": "ParamGroup7",
+			"GroupId": "",
+			"Name": "捏臉手專區"
+		},
+		{
+			"Id": "ParamGroup5",
+			"GroupId": "",
+			"Name": "手們"
+		},
+		{
+			"Id": "ParamGroup",
+			"GroupId": "",
+			"Name": "五官們"
+		},
+		{
+			"Id": "ParamGroup3",
+			"GroupId": "",
+			"Name": "髮晃"
+		},
+		{
+			"Id": "ParamGroup2",
+			"GroupId": "",
+			"Name": "眼睛晃動們"
+		},
+		{
+			"Id": "ParamGroup4",
+			"GroupId": "",
+			"Name": "裙子"
+		},
+		{
+			"Id": "ParamGroup6",
+			"GroupId": "",
+			"Name": "基礎參數們"
+		}
+	],
+	"Parts": [
+		{
+			"Id": "Part31",
+			"Name": "至頂用"
+		},
+		{
+			"Id": "Part29",
+			"Name": "初步整理"
+		},
+		{
+			"Id": "Part",
+			"Name": "手部合掌插分5"
+		},
+		{
+			"Id": "Part4",
+			"Name": "手部撩頭髮插分4"
+		},
+		{
+			"Id": "Part5",
+			"Name": "手部親手插分3"
+		},
+		{
+			"Id": "Part8",
+			"Name": "五官(5)"
+		},
+		{
+			"Id": "Part15",
+			"Name": "臉"
+		},
+		{
+			"Id": "Part17",
+			"Name": "手部親手上手臂插分3"
+		},
+		{
+			"Id": "Part18",
+			"Name": "手部合掌插分5上手臂"
+		},
+		{
+			"Id": "Part19",
+			"Name": "手部差分1"
+		},
+		{
+			"Id": "Part25",
+			"Name": "繩子裝飾"
+		},
+		{
+			"Id": "Part26",
+			"Name": "下半身"
+		},
+		{
+			"Id": "Part22",
+			"Name": "手部差分2"
+		},
+		{
+			"Id": "Part27",
+			"Name": "後髮"
+		},
+		{
+			"Id": "Part2",
+			"Name": "手5>"
+		},
+		{
+			"Id": "Part3",
+			"Name": "手5<"
+		},
+		{
+			"Id": "Part6",
+			"Name": "手3手掌2<"
+		},
+		{
+			"Id": "Part7",
+			"Name": "手3手掌<"
+		},
+		{
+			"Id": "Part9",
+			"Name": "嘴"
+		},
+		{
+			"Id": "Part13",
+			"Name": "眼範例<"
+		},
+		{
+			"Id": "Part30",
+			"Name": "<眼"
+		},
+		{
+			"Id": "Part14",
+			"Name": "眼"
+		},
+		{
+			"Id": "Part16",
+			"Name": "臉"
+		},
+		{
+			"Id": "Part20",
+			"Name": "手<"
+		},
+		{
+			"Id": "Part21",
+			"Name": "手>"
+		},
+		{
+			"Id": "Part23",
+			"Name": "手2<"
+		},
+		{
+			"Id": "Part24",
+			"Name": "手2>"
+		},
+		{
+			"Id": "Part28",
+			"Name": "星圖"
+		},
+		{
+			"Id": "Part10",
+			"Name": "氣嘴"
+		},
+		{
+			"Id": "Part11",
+			"Name": "嘴"
+		},
+		{
+			"Id": "Part12",
+			"Name": "笑嘴"
+		}
+	],
+	"CombinedParameters": [
+		[
+			"ParamMouthForm",
+			"ParamMouthOpenY"
+		],
+		[
+			"ParamAngleXTrue",
+			"ParamAngleYTrue"
+		]
+	]
+}
